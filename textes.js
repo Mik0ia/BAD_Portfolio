@@ -383,6 +383,20 @@ Raphaël BARRIÈRE
 Alex CAVALLARO
 Louka VERGÈS
 
-`
+`,
+12 :`
+**Pas 2 Cadeaux !** est un jeu de tir coop en local, cartoon et nerveux, où vous aurez envie d'insulter votre partenaire plus d'une fois.
 
+**Histoire**
+C'était censé être le plus bel anniversaire de l'année. Le gâteau était prêt, les ballons gonflés, et une montagne de cadeaux attendait Allan… jusqu'à ce que Benji, le boss de la mafia (aussi mystérieux qu'exceptionnellement beau), débarque avec ses hommes et embarque tous les cadeaux.
+
+**Le gameplay**
+Allan et Alizé partagent le même écran et doivent avancer ensemble à travers cinq niveaux remplis de mafieux armés jusqu'aux dents.
+
+*Cinq armes au style bien marqué (avec des armes secrètes aussi)
+Un décor qui se retourne contre vous (ou pour vous)
+Des ennemis qui s'adaptent
+La réanimation
+Débloquer des nouvelles Maps et Armes*
+`
 };

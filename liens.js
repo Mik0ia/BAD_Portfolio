@@ -74,5 +74,4 @@ const LIENS = {
   12: [
     { nom : "Itch.io", url : "https://bengamin-dev.itch.io/pas-2-cadeaux", survol : "Télécharger le jeu sur Itch.io", couleur : "#cc2e2e"}
   ]
-
 };
