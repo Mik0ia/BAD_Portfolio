@@ -108,7 +108,7 @@ const PROJETS = [
   { id: 10, type: "Jeu Mobile", statut: "Terminé", image: "https://github.com/Mik0ia/BAD_Portfolio/blob/main/ASSETS/CARTOUCHES/Untouchable_Meal_LOGO.png?raw=true", nom: "Untouchable Meal",
     description: "Un jeu d'ambiance RP multijoueur inspiré de l'Undercover et du Loup-Garou où les joueurs doivent aider Al Capone à récupérer la marchandise sans se faire démasquer par leurs ennemis." },
     
-  { id: 11, type: "Jeu Vidéo", statut: "Terminé", image: "https://github.com/Mik0ia/BAD_Portfolio/blob/main/ASSETS/CARTOUCHES/Pas2Cadeaux_LOGO.png?raw=true", nom: "Pas 2 Cadeaux !",
+  { id: 12, type: "Jeu Vidéo", statut: "Terminé", image: "https://github.com/Mik0ia/BAD_Portfolio/blob/main/ASSETS/CARTOUCHES/Pas2Cadeaux_LOGO.png?raw=true", nom: "Pas 2 Cadeaux !",
     description: "Un jeu de tir en top down en coop ou vous devez récupérer les cadeaux volé par le boss de la mafia." }
 ];
 
