@@ -398,5 +398,27 @@ Un décor qui se retourne contre vous (ou pour vous)
 Des ennemis qui s'adaptent
 La réanimation
 Débloquer des nouvelles Maps et Armes*
+
+**La boucle de jeu**
+Choisissez votre niveau et votre arme, chacun de votre côté.
+Traversez le niveau : éliminez les mafieux, et détruisez tous.
+Battez le boss et récupérez le cadeau pour terminer le niveau.
+Obtenez votre note, de S à E, selon votre temps et votre nombre de morts. Les tueries ne rapportent rien : seuls comptent la vitesse et la survie.
+Débloquez de nouveaux niveaux et de nouvelles armes, puis recommencez pour décrocher le S.
+
+**Les contrôles**
+Pas 2 Cadeaux ! se joue à deux, en local, avec deux manettes.
+
+Action	Manette (classique)	Manette (Roguelike)
+Se déplacer	Joystick Gauche	Joystick Gauche
+Viser	Joystick Droit
+Joystick Droit
+Tirer / frapper	RT/LT	RT/LT/RB/LB
+Recharger	RB/LB	X
+Réanimer son partenaire	X	A
+Menus : valider / retour	A / B	A / B
+Changer d'arme (sélection)	LB / RB	LB / RB
+Changer de mode de contrôle (sélection)	Bouton Menu ☰	Bouton Menu ☰
+Deux modes de contrôle sont disponibles : le mode classique et le mode Roguelike.
 `
 };
