@@ -86,5 +86,20 @@ const ACTUS = [
     date: "2026-10-11",
     titre: "Mon portfolio :",
     texte : ` **Aujourd'hui je partage enfin mon nouveau portfolio profitez bien de votre visite !**`,
+  },
+  {
+    date: "2026-12-23",
+    titre: "C'est Noël avant l'heure car Pas 2 Cadeaux est sorti !",
+    texte: `**Pas 2 Cadeaux** est un jeu en coop local 2 joueurs ou vous devez avancer dans des niveaux pour récupérer le cadeau qui est caché dedans. Pour cela vous aurez plusieurs armes à votre disposition mais vos adversaires aussi, et attention car le friendly fire est pour tout le monde aussi bien ami que ennemis, alors visez bien avant de mettre un -200 dans la tête de votre allié.
+    
+    https://github.com/Mik0ia/BAD_Portfolio/blob/main/ASSETS/SCREENS/P2C/image%2047.png?raw=true
+
+    Donc si vous avez envie d'un gameplay fun et nerveux en coop avec votre pote, votre frère, votre sœur, votre cousine ou même votre grand mère le jeu est dispo et gratuit sur itch.io :
+    
+    `,
+    liens : [
+      { nom : "Itch.io", url : "https://bengamin-dev.itch.io/pas-2-cadeaux", survol : "Télécharger le jeu sur Itch.io", couleur : "#cc2e2e"},
+      { nom : "Discord", url : "https://discord.gg/DJGt97S6tw", survol : "Serveur pour trouver des coéquippiers", couleur : "#3b41f6"}
+    ]
   }
 ];

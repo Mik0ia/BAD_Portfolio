@@ -387,8 +387,12 @@ Louka VERGÈS
 12 :`
 **Pas 2 Cadeaux !** est un jeu de tir coop en local, cartoon et nerveux, où vous aurez envie d'insulter votre partenaire plus d'une fois.
 
+https://github.com/Mik0ia/BAD_Portfolio/blob/main/ASSETS/SCREENS/P2C/image%2047.png?raw=true
+
 **Histoire**
 C'était censé être le plus bel anniversaire de l'année. Le gâteau était prêt, les ballons gonflés, et une montagne de cadeaux attendait Allan… jusqu'à ce que Benji, le boss de la mafia (aussi mystérieux qu'exceptionnellement beau), débarque avec ses hommes et embarque tous les cadeaux.
+
+https://github.com/Mik0ia/BAD_Portfolio/blob/main/ASSETS/SCREENS/P2C/image%2043.png
 
 **Le gameplay**
 Allan et Alizé partagent le même écran et doivent avancer ensemble à travers cinq niveaux remplis de mafieux armés jusqu'aux dents.
@@ -399,12 +403,16 @@ Des ennemis qui s'adaptent
 La réanimation
 Débloquer des nouvelles Maps et Armes*
 
+https://github.com/Mik0ia/BAD_Portfolio/blob/main/ASSETS/SCREENS/P2C/image%2044.png
+
 **La boucle de jeu**
 Choisissez votre niveau et votre arme, chacun de votre côté.
 Traversez le niveau : éliminez les mafieux, et détruisez tous.
 Battez le boss et récupérez le cadeau pour terminer le niveau.
 Obtenez votre note, de S à E, selon votre temps et votre nombre de morts. Les tueries ne rapportent rien : seuls comptent la vitesse et la survie.
 Débloquez de nouveaux niveaux et de nouvelles armes, puis recommencez pour décrocher le S.
+
+https://github.com/Mik0ia/BAD_Portfolio/blob/main/ASSETS/SCREENS/P2C/image%2045.png
 
 **Les contrôles**
 Pas 2 Cadeaux ! se joue à deux, en local, avec deux manettes.
@@ -430,5 +438,8 @@ Changer d'arme (sélection) LB / RB
 Changer de mode de contrôle (sélection)	Bouton Menu ☰
 
 *Deux modes de contrôle sont disponibles : le mode classique et le mode Roguelike.*
+
+https://github.com/Mik0ia/BAD_Portfolio/blob/main/ASSETS/SCREENS/P2C/image%2046.png
+
 `
 };
