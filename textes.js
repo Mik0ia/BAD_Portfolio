@@ -409,16 +409,26 @@ Débloquez de nouveaux niveaux et de nouvelles armes, puis recommencez pour déc
 **Les contrôles**
 Pas 2 Cadeaux ! se joue à deux, en local, avec deux manettes.
 
-Action	Manette (classique)	Manette (Roguelike)
-Se déplacer	Joystick Gauche	Joystick Gauche
+Action	Manette (classique)	
+Se déplacer	Joystick Gauche
 Viser	Joystick Droit
-Joystick Droit
-Tirer / frapper	RT/LT	RT/LT/RB/LB
-Recharger	RB/LB	X
-Réanimer son partenaire	X	A
-Menus : valider / retour	A / B	A / B
-Changer d'arme (sélection)	LB / RB	LB / RB
-Changer de mode de contrôle (sélection)	Bouton Menu ☰	Bouton Menu ☰
-Deux modes de contrôle sont disponibles : le mode classique et le mode Roguelike.
+Tirer / frapper	RT/LT	
+Recharger	RB/LB
+Réanimer son partenaire	X
+Menus : valider / retour	A / B	
+Changer d'arme (sélection)	LB / RB
+Changer de mode de contrôle (sélection)	Bouton Menu ☰
+
+Action Manette (Roguelike)
+Se déplacer	Joystick Gauche
+Viser	Joystick Droit
+Tirer / frapper	RT/LT/RB/LB
+Recharger	X
+Réanimer son partenaire A
+Menus : valider / retour	A / B
+Changer d'arme (sélection) LB / RB
+Changer de mode de contrôle (sélection)	Bouton Menu ☰
+
+*Deux modes de contrôle sont disponibles : le mode classique et le mode Roguelike.*
 `
 };
